@@ -684,7 +684,7 @@ nav a:hover {
         height: 62vh;
         min-height: 440px;
         max-height: 640px;
-        background-image: url('images/hero-mobile-powell.jpg');
+        background-image: url('images/hero-mobile-soth-charles.jpg');
         background-size: cover;
         background-position: 50% 50%;
     }
@@ -696,7 +696,8 @@ nav a:hover {
     }
 
     /* The phone photo follows the next session's Luma cover (JC, 11/17).
-       S42: Gus Powell's fog; a pale ground, so red type, as on the cover. */
+       S43: Alec Soth's Charles, cut close so the title sits on the white
+       winter sky beside his face; a pale ground, so red type, as on the cover. */
     .hero-title {
         font-size: clamp(56px, 18vw, 80px);
         color: var(--tmc-red);
