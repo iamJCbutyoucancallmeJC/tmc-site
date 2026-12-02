@@ -8,6 +8,29 @@
   },
   "entries": [
     {
+      "date": "2026-12-02",
+      "title": "The spring dates, on one picture",
+      "summary": "The Details page carries the spring 2027 season as one image under the Luma calendar: all fourteen dates over Manuel Álvarez Bravo's Los agachados, men on stools at a lunch counter.",
+      "options": [
+        {
+          "key": "A",
+          "title": "Los agachados",
+          "picked": "picked 12/2",
+          "blurb": "Álvarez Bravo, Mexico City, 1934. Working men from behind at a lunch counter, white masthead on the dark interior."
+        },
+        {
+          "key": "B",
+          "title": "4th of July Picnic",
+          "blurb": "Sternfeld, 1979. A man alone at a table set on a new cul-de-sac; it ran here once before as a homepage flyer."
+        },
+        {
+          "key": "C",
+          "title": "Two barbers",
+          "blurb": "Esiebo, from Pride. Held back: the title, place and year are not yet confirmed."
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "Charles, cut close",
       "summary": "For December 15 the phone shows Alec Soth's Charles, cut close so the title sits on the white sky beside his face. His model planes stay on the Luma cover."
