@@ -248,7 +248,10 @@ nav a:hover {
 
 .fall-date-list .past {
     text-decoration: line-through;
-    opacity: 0.45;
+    /* A muted color, not opacity: #111 at 0.45 on the cream panel read 3.1:1
+       and failed color-contrast once the dates went past (site-qa weekly
+       2026-12-15, a11y errors 21 -> 29). #6b665f is 5.3:1. */
+    color: #6b665f;
 }
 
 .session-info .club-line {
